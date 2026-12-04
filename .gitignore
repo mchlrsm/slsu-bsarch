@@ -1,0 +1,9 @@
+# earlier design versions and working files — not part of the live site
+v1-editorial/
+v2-blueprint/
+assets/old/
+assets/*-original.jpg
+assets/logo-department*.png
+assets/campus.webp
+assets/photos/credits.json
+.DS_Store
