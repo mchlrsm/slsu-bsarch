@@ -408,7 +408,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 .m-logo::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 38%; background: linear-gradient(to top, rgba(201, 212, 222, 0.55), transparent); }
 .m-logo img { width: 50%; height: 50%; object-fit: contain; position: relative; z-index: 1; filter: drop-shadow(0 18px 22px rgba(30, 23, 75, 0.2)); transition: transform 0.7s var(--spring); }
 .member:hover .m-logo img { transform: scale(1.08) translateY(-6px); }
-.m-body { padding: 22px 24px 28px; }
+.m-body { padding: 30px 26px 30px 30px; }
 .m-role { font-family: var(--f-serif); font-style: italic; font-size: 17px; color: var(--blue); }
 .member h3 { font-family: var(--f-display); font-weight: 700; font-size: 25px; letter-spacing: -0.01em; line-height: 1.05; margin: 4px 0 12px; }
 .member p { color: var(--ink-2); font-size: 14.5px; line-height: 1.65; }
