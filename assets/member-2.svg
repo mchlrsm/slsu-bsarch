@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-  <rect x="14" y="14" width="172" height="172" fill="#0a1f44" transform="rotate(45 100 100)"/>
-  <path d="M68 70h64L68 130h64" stroke="#eef3f8" stroke-width="12" stroke-linejoin="miter"/>
-  <circle cx="100" cy="100" r="8" fill="#1a7fc4"/>
+  <rect x="28" y="28" width="144" height="144" fill="#1e174b" transform="rotate(45 100 100)"/>
+  <text x="100" y="128" text-anchor="middle" font-family="Cambria, Georgia, 'Times New Roman', serif" font-weight="700" font-size="56" fill="#6aa1d7" letter-spacing="1">JU</text>
+  <path d="M16 186h168" stroke="#1e174b" stroke-width="6"/>
 </svg>

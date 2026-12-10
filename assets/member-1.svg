@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
-  <circle cx="100" cy="100" r="92" fill="#1a7fc4"/>
-  <path d="M60 140V60h44a24 24 0 0 1 0 48H60" stroke="#f8fbfd" stroke-width="12" stroke-linejoin="round"/>
-  <path d="M104 108l36 32" stroke="#0a1f44" stroke-width="12" stroke-linecap="square"/>
+  <path d="M30 172V82a70 70 0 0 1 140 0v90z" fill="#2b66b6"/>
+  <text x="100" y="128" text-anchor="middle" font-family="Cambria, Georgia, 'Times New Roman', serif" font-weight="700" font-size="72" fill="#f6f7f5" letter-spacing="1">K</text>
+  <path d="M16 186h168" stroke="#1e174b" stroke-width="6"/>
 </svg>

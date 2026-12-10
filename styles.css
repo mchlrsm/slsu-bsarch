@@ -396,9 +396,10 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 .principle h4 { font-family: var(--f-display); font-weight: 700; font-size: 26px; letter-spacing: -0.01em; margin: 18px 0 10px; }
 .principle p { color: var(--ink-2); font-size: 15.5px; }
 
-.team { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.team { display: grid; grid-template-columns: repeat(8, 1fr); gap: 28px 24px; }
+.team .member { grid-column: span 2; }
+.team .member:nth-child(5) { grid-column: 2 / span 2; } /* brick-bond: row of 3 sits offset under row of 4 */
 .member { position: relative; background: var(--white); box-shadow: var(--sh-1); transition: transform 0.6s var(--spring), box-shadow 0.35s var(--ease); }
-.member:nth-child(3n + 2) { margin-top: 56px; margin-bottom: -56px; }
 .member:hover { transform: translateY(-10px); box-shadow: var(--sh-3); }
 .member:active { transform: translateY(-4px); }
 .member::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: var(--blue); transform: scaleY(0.25); transform-origin: top; transition: transform 0.6s var(--ease); z-index: 1; }
@@ -407,10 +408,10 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 .m-logo::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 38%; background: linear-gradient(to top, rgba(201, 212, 222, 0.55), transparent); }
 .m-logo img { width: 50%; height: 50%; object-fit: contain; position: relative; z-index: 1; filter: drop-shadow(0 18px 22px rgba(30, 23, 75, 0.2)); transition: transform 0.7s var(--spring); }
 .member:hover .m-logo img { transform: scale(1.08) translateY(-6px); }
-.m-body { padding: 26px 30px 32px; }
+.m-body { padding: 22px 24px 28px; }
 .m-role { font-family: var(--f-serif); font-style: italic; font-size: 17px; color: var(--blue); }
-.member h3 { font-family: var(--f-display); font-weight: 700; font-size: 28px; letter-spacing: -0.01em; line-height: 1.05; margin: 4px 0 14px; }
-.member p { color: var(--ink-2); font-size: 15px; line-height: 1.65; }
+.member h3 { font-family: var(--f-display); font-weight: 700; font-size: 25px; letter-spacing: -0.01em; line-height: 1.05; margin: 4px 0 12px; }
+.member p { color: var(--ink-2); font-size: 14.5px; line-height: 1.65; }
 .m-skills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
 .m-skills span { font-size: 12px; padding: 5px 11px; border-radius: 999px; background: var(--wall-2); color: var(--ink-2); }
 
